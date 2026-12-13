@@ -1,0 +1,25 @@
+Xyrix Sentinel — End-User License Agreement (Closed-Source Binary License)
+Copyright (c) 2026 Sakith Lomitha & Xyrix Sentinel Contributors. All rights reserved.
+
+1. Grant of License
+   - Lite (Free): You may download and use the Xyrix Sentinel binary ("Software")
+     free of charge for personal or non-commercial security protection.
+   - Sentinel Pro: Unlocking Pro features requires a valid license key,
+     subscription, or One-Time VIP Access Key issued by the Licensor.
+
+2. Restrictions
+   You may NOT:
+   - Decompile, disassemble, reverse-engineer, or redistribute modified copies
+     of the Software.
+   - Bypass, forge, share, or resell single-PC license keys or tokens.
+   - Represent yourself as the original author or publisher of the Software.
+
+3. Privacy & Telemetry
+   All session protection, canary monitoring, and incident logs run 100% locally
+   on your Windows device. Network requests occur only when you check for
+   updates or activate/validate a license key.
+
+4. Disclaimer of Warranty
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED. IN NO EVENT SHALL THE AUTHORS BE LIABLE FOR ANY DAMAGES ARISING
+   FROM THE USE OF THIS SOFTWARE.
