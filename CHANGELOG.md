@@ -5,6 +5,19 @@ All notable changes to **Xyrix's Session Vault Guard** (`Xyrix Sentinel`) will b
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.8.2] - 2026-12-14
+
+### Security
+- **License Worker Hardening (`license-worker/src/index.js`, `schema.sql`):** Verified deterministic Ed25519 signatures, `version === 1`, `kind === "subscription"`, and active D1 seat rows on `/v1/validate` (#48); gated `/v1/claim-order` behind 15-minute emailed one-time verification codes (`claim_challenges`) (#49); rejected `test_mode` orders and added product/seller allowlist & chargeback revocation checks on Lemon Squeezy and Gumroad webhooks (#50).
+- **Safelist & Layer-2 Rule Hardening (`vault-core::safelist`, `rules`):** Anchored critical OS/Defender/Sentinel paths to `[a-z]:\` or `\device\harddiskvolume<digits>\` and removed prefix wildcards (#51, #52); required verified Authenticode publisher + non-Temp/Downloads path for browser child exemption and enforced Rule B for unapproved parents launching custom `--user-data-dir` (#53).
+- **Decoy & Path Canonicalization (`vault-core::decoy`):** Rejected `"Default"` and path traversal (`..`, `/`, `\`) in decoy profile names (#54); stripped `//?/` / `\\.\` / NTFS ADS (`:stream`), resolved `.` / `..` segments, and trimmed trailing dots/spaces in `normalize_win_path_str` (#59).
+- **Self-Updater Integrity & Handoff Validation (`vault-app::updater`, `main.rs`):** Pinned `download_url` to official `Xyrix-Sentinel-Releases` GitHub hosts and verified Authenticode publisher matching when the running binary is signed (#55); validated `PendingUpdateRequest` (`staged_exe` inside admin-protected `VaultState\Updates\`, `target_exe == current_exe`), verified `--apply-update` staging path, and wiped pre-planted handoff manifests during elevated init (#56).
+- **Offline Token & Anti-Rollback (`vault-core::licensing`, `vault-engine::licensing`):** Enforced `version == 1`, non-future `issued_at_utc`, non-null subscription expiry, and monotonic `last_validated_utc` high-water mark persistence in DPAPI `license.dat` (#58).
+
+### Fixed
+- **Expanded Browser & Profile Coverage (`vault-core::discovery`, `rules`):** Added `opera_gx.exe`, `chromium.exe`, `arc.exe`, and `yandex.exe` to `MONITORED_BROWSER_EXECUTABLES` plus Beta/Canary/Dev/Chromium/Arc/Yandex roots and `Guest Profile` / `System Profile` discovery (#60); replaced `name[..8]` slicing with UTF-8-safe byte prefixing (#57).
+- **VIP Minting CLI (`license-worker/mint-code.mjs`):** Printed minted codes before clipboard copy and replaced undefined `tryCopyClipboard` with `copyToWindowsClipboard` (#61).
+
 ## [1.8.1] - 2026-12-14
 
 ### Changed

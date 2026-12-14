@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-1.8.1-0969da" alt="version 1.8.1" />
+  <img src="https://img.shields.io/badge/version-1.8.2-0969da" alt="version 1.8.2" />
   <img src="https://img.shields.io/badge/Windows-supported-2ea44f?logo=windows&logoColor=white" alt="Windows supported" />
   <img src="https://img.shields.io/badge/Linux-fanotify%20adapter-2ea44f?logo=linux&logoColor=white" alt="Linux fanotify adapter" />
   <img src="https://img.shields.io/badge/Built%20with-Rust-dea584?logo=rust&logoColor=white" alt="Built with Rust" />
@@ -17,10 +17,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/SakithLomitha/Xyrix-Sentinel-Releases/releases/download/v1.8.1/XyrixSentinel.exe">
-    <img src="https://img.shields.io/badge/Download-XyrixSentinel.exe%20(v1.8.1)-2ea44f?style=for-the-badge&logo=windows&logoColor=white" alt="Download XyrixSentinel.exe" />
+  <a href="https://github.com/SakithLomitha/Xyrix-Sentinel-Releases/releases/download/v1.8.2/XyrixSentinel.exe">
+    <img src="https://img.shields.io/badge/Download-XyrixSentinel.exe%20(v1.8.2)-2ea44f?style=for-the-badge&logo=windows&logoColor=white" alt="Download XyrixSentinel.exe" />
   </a>
-  <a href="https://github.com/SakithLomitha/Xyrix-Sentinel-Releases/releases/download/v1.8.1/xyrix-sentinel-v1.8.1-windows-x64.zip">
+  <a href="https://github.com/SakithLomitha/Xyrix-Sentinel-Releases/releases/download/v1.8.2/xyrix-sentinel-v1.8.2-windows-x64.zip">
     <img src="https://img.shields.io/badge/Download-Portable%20ZIP-0969da?style=for-the-badge" alt="Download Portable ZIP" />
   </a>
 </p>
@@ -29,7 +29,7 @@
 
 ## Download & Quick Start (3 Steps)
 
-1. **Download:** Click **[Download XyrixSentinel.exe (v1.8.1)](https://github.com/SakithLomitha/Xyrix-Sentinel-Releases/releases/download/v1.8.1/XyrixSentinel.exe)** (or the [Portable ZIP](https://github.com/SakithLomitha/Xyrix-Sentinel-Releases/releases/download/v1.8.1/xyrix-sentinel-v1.8.1-windows-x64.zip) on [Releases](https://github.com/SakithLomitha/Xyrix-Sentinel-Releases/releases)).
+1. **Download:** Click **[Download XyrixSentinel.exe (v1.8.2)](https://github.com/SakithLomitha/Xyrix-Sentinel-Releases/releases/download/v1.8.2/XyrixSentinel.exe)** (or the [Portable ZIP](https://github.com/SakithLomitha/Xyrix-Sentinel-Releases/releases/download/v1.8.2/xyrix-sentinel-v1.8.2-windows-x64.zip) on [Releases](https://github.com/SakithLomitha/Xyrix-Sentinel-Releases/releases)).
 2. **Launch:** Double-click **`XyrixSentinel.exe`** and click **Yes** when Windows asks for Administrator permission *(needed for Windows live file/process telemetry — no black console window opens)*.
 3. **Protect:** You'll see a **Green Shield** icon in your taskbar tray:
    - **Left-click** the shield icon anytime to open the Dashboard.
