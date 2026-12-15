@@ -17,6 +17,9 @@
 </p>
 
 <p align="center">
+  <a href="https://apps.microsoft.com/detail/9PPH2GTM41CH">
+    <img src="https://img.shields.io/badge/Microsoft%20Store-Get%20Xyrix%20Sentinel-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="Get it from Microsoft Store" />
+  </a>
   <a href="https://github.com/SakithLomitha/Xyrix-Sentinel-Releases/releases/download/v1.8.2/XyrixSentinel.exe">
     <img src="https://img.shields.io/badge/Download-XyrixSentinel.exe%20(v1.8.2)-2ea44f?style=for-the-badge&logo=windows&logoColor=white" alt="Download XyrixSentinel.exe" />
   </a>
@@ -29,14 +32,14 @@
 
 ## Download & Quick Start (3 Steps)
 
-1. **Download:** Click **[Download XyrixSentinel.exe (v1.8.2)](https://github.com/SakithLomitha/Xyrix-Sentinel-Releases/releases/download/v1.8.2/XyrixSentinel.exe)** (or the [Portable ZIP](https://github.com/SakithLomitha/Xyrix-Sentinel-Releases/releases/download/v1.8.2/xyrix-sentinel-v1.8.2-windows-x64.zip) on [Releases](https://github.com/SakithLomitha/Xyrix-Sentinel-Releases/releases)).
+1. **Download:** Install from **[Microsoft Store](https://apps.microsoft.com/detail/9PPH2GTM41CH)** *(recommended — signed by Microsoft, zero SmartScreen prompt)*, or click **[Download XyrixSentinel.exe (v1.8.2)](https://github.com/SakithLomitha/Xyrix-Sentinel-Releases/releases/download/v1.8.2/XyrixSentinel.exe)** / **[Portable ZIP](https://github.com/SakithLomitha/Xyrix-Sentinel-Releases/releases/download/v1.8.2/xyrix-sentinel-v1.8.2-windows-x64.zip)** on [Releases](https://github.com/SakithLomitha/Xyrix-Sentinel-Releases/releases).
 2. **Launch:** Double-click **`XyrixSentinel.exe`** and click **Yes** when Windows asks for Administrator permission *(needed for Windows live file/process telemetry — no black console window opens)*.
 3. **Protect:** You'll see a **Green Shield** icon in your taskbar tray:
    - **Left-click** the shield icon anytime to open the Dashboard.
    - Click **`Protect All Browsers`** to plant decoy traps inside Chrome, Edge, Brave, Vivaldi, Firefox, Discord, Telegram, and Exodus.
    - *(Optional Away Mode)* Click **`Lock Closed Vaults`** or **`Close Apps & Lock All`** when stepping away; when you click **`Turn Off & Restore All Sessions`**, original permissions and pre-lock login sessions are restored cleanly with zero re-login needed.
 
-> Note: Because `XyrixSentinel.exe` is an unsigned release right now, Windows SmartScreen may show *"Windows protected your PC"* on first run — click **More info → Run anyway** (or sign locally for this PC using [scripts/sign-local-dev.ps1](scripts/sign-local-dev.ps1)).
+> Note: For direct GitHub `.exe` downloads, Windows SmartScreen may show *"Windows protected your PC"* on first run — click **More info → Run anyway** (or install from **[Microsoft Store](https://apps.microsoft.com/detail/9PPH2GTM41CH)** for a Microsoft-signed install).
 
 ---
 
